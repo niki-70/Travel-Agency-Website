@@ -12,6 +12,7 @@
   padding: 30px 50px;
   display: flex;
   justify-content: space-between;
+  flex-wrap: wrap;
 }
 
 .navigation a{
@@ -25,15 +26,72 @@
   padding: 14px 38px;
   border-radius: 38px;
   border-color: white;
-  border: none;
+  border: 2px solid white;
+  font-size: 16px;
+  background: transparent;
 }
 
 .HeroSection{
   margin: 50px;
+  color: white;
+}
+
+.HeroSection h2{
+  font-size: 60px;
+  font-weight: 700px;
 }
 
 .HeroSection p{
   padding:30px 0 40px 0;
+}
+
+
+.HeroSection button{
+  background-color: #CCF32F;
+  padding: 14px 38px;
+  border-radius: 38px;
+  border: none;
+  font-size: 16px;
+  align-items: center;
+}
+
+.BottomHeader{
+  color: white;
+  margin: 0 50px 0 50px
+}
+
+.Steps{
+  display: flex;
+  margin: 0 50px 0 50px;
+}
+
+.step{
+  padding: 20px 40px 0 40px;
+}
+
+.step h4{
+  padding: 10px;
+}
+
+.step h5{
+  padding-bottom: 10px;
+}
+.container{
+  background-color: #D9ED82;
+  padding: 50px;
+  margin-bottom: 50px;
+}
+
+.CardContainer{
+  display: flex;
+}
+
+.card{
+  padding: 50px;
+}
+
+.card img{
+  padding: 0 0 10px 10px;
 }
 
 .FrameBG1 {
@@ -68,12 +126,53 @@
   border-radius: 20px;
 }
 
+.HeaderSec{
+  margin: 50px ;
+}
+
+.HeaderSec{
+  font-size: 20px;
+}
+
+.component{
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.component h2{
+  font-size: 40px;
+}
+
+.RightArr{
+  background-color: black;
+  border-radius: 25px;
+  padding: 3px 15px;
+  border: 2px solid black;
+}
+
+.LeftArr{
+  border-radius: 25px;
+  padding: 3px 15px;
+  background: transparent;
+  border: 2px solid black;
+}
+
+.Frames{
+  margin: 0 0 50px 50px;
+  display: flex;
+  gap: 20px;
+  color: white;
+  text-align: center;
+}
+
 .GImg1 {
   background-image: url(assests/Rectangle11.png);
   width: 390px;
   height: 404px;
   opacity: 1;
   border-radius: 20px;
+  
 }
 
 .GImg2 {
@@ -106,4 +205,31 @@
   height: 404px;
   opacity: 1;
   border-radius: 20px;
+}
+
+.BlogSec{
+  margin-left: 50px;
+}
+
+.BlogSec h4{
+  margin: 10px 0;
+}
+
+.BlogHeadSec{
+  display: display;
+  justify-content: space-betweenx;
+}
+
+.BlogHeadSec h2{
+  margin-bottom: 10px;
+  font-size: 40px;
+}
+
+.BlogHeadSec button{
+  background-color: #CCF32F;
+  padding: 14px 38px;
+  border-radius: 38px;
+  border: none;
+  font-size: 16px;
+  
 }
