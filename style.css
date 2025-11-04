@@ -3,95 +3,166 @@
   padding: 0;
 }
 
+@font-face{
+  font-family: "Inter";
+  src: url(fonts/Inter/Inter-VariableFont_opsz\,wght.ttf)
+}
+
+@font-face{
+  font-family: "Playfair Display";
+  src: url(fonts/PlayfairDisplay-VariableFont_wght.ttf);
+}
+
 .header {
   background-image: url(assests/Rectangle2.png);
-  width: 1270px;
-  height: 600px;
 }
-.navbar{
+
+.headerBG {
+  background-color: rgba(0, 0, 0, 0.368);
+  height: 100%;
+  padding-bottom: 40px;
+}
+
+.navbar {
   padding: 30px 50px;
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
+  font-family: "Inter";
+  align-items: center ;
 }
 
-.navigation a{
+.logo h1{
   color: white;
-  font-size: 15px;  
+  margin: 40px;
+}
+
+.navigation{
+  margin: 0 20 0 50px;
+}
+
+.navigation a {
+  color: white;
+  font-size: 15px;
   text-decoration: none;
   margin: 0 30px;
 }
 
-.navigation button{
+
+
+.navigation button {
   padding: 14px 38px;
   border-radius: 38px;
   border-color: white;
   border: 2px solid white;
   font-size: 16px;
   background: transparent;
-}
-
-.HeroSection{
-  margin: 50px;
   color: white;
 }
 
-.HeroSection h2{
-  font-size: 60px;
-  font-weight: 700px;
+.HeroSection {
+  margin-bottom: 50px;
+  padding-left: 50px;
+  color: white;
 }
 
-.HeroSection p{
-  padding:30px 0 40px 0;
+.HeroSection h2 {
+  font-size: 45px;
+  margin-left: 40px;
+  font-family: "Playfair Display";
 }
 
+.HeroSection p {
+  padding: 30px 0 40px 0;
+  margin-left: 40px;
+}
 
-.HeroSection button{
-  background-color: #CCF32F;
+.HeroSection button {
+  background-color: #ccf32f;
   padding: 14px 38px;
+  margin-left: 40px;
   border-radius: 38px;
   border: none;
   font-size: 16px;
   align-items: center;
 }
 
-.BottomHeader{
+.BottomHeader {
   color: white;
-  margin: 0 50px 0 50px
 }
 
-.Steps{
+.Steps {
   display: flex;
   margin: 0 50px 0 50px;
 }
 
-.step{
+.step {
   padding: 20px 40px 0 40px;
 }
 
-.step h4{
-  padding: 10px;
+
+.step h4 {
+  padding: 10px 0;
 }
 
-.step h5{
+.step h5 {
   padding-bottom: 10px;
 }
-.container{
-  background-color: #D9ED82;
+.container {
+  background-color: #d9ed82;
   padding: 50px;
   margin-bottom: 50px;
 }
 
-.CardContainer{
+.CardContainer {
   display: flex;
+  ;
 }
 
-.card{
+.card {
   padding: 50px;
 }
 
-.card img{
+.card img {
   padding: 0 0 10px 10px;
+}
+
+.HeaderSec {
+  margin: 50px;
+  font-size: 20px;
+}
+
+.component {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.component h2 {
+  font-size: 40px;
+}
+
+.RightArr {
+  background-color: black;
+  border-radius: 25px;
+  padding: 3px 15px;
+  border: 2px solid black;
+}
+
+.LeftArr {
+  border-radius: 25px;
+  padding: 3px 15px;
+  background: transparent;
+  border: 2px solid black;
+}
+
+.Frames {
+  margin: 0 0 50px 50px;
+  display: flex;
+  gap: 20px;
+  color: white;
+  text-align: center;
 }
 
 .FrameBG1 {
@@ -126,45 +197,8 @@
   border-radius: 20px;
 }
 
-.HeaderSec{
-  margin: 50px ;
-}
 
-.HeaderSec{
-  font-size: 20px;
-}
 
-.component{
-  margin-top: 10px;
-  display: flex;
-  justify-content: space-between;
-}
-
-.component h2{
-  font-size: 40px;
-}
-
-.RightArr{
-  background-color: black;
-  border-radius: 25px;
-  padding: 3px 15px;
-  border: 2px solid black;
-}
-
-.LeftArr{
-  border-radius: 25px;
-  padding: 3px 15px;
-  background: transparent;
-  border: 2px solid black;
-}
-
-.Frames{
-  margin: 0 0 50px 50px;
-  display: flex;
-  gap: 20px;
-  color: white;
-  text-align: center;
-}
 
 .GImg1 {
   background-image: url(assests/Rectangle11.png);
@@ -172,7 +206,6 @@
   height: 404px;
   opacity: 1;
   border-radius: 20px;
-  
 }
 
 .GImg2 {
@@ -207,29 +240,134 @@
   border-radius: 20px;
 }
 
-.BlogSec{
-  margin-left: 50px;
+.BlogSec {
+  padding: 0 50px;
 }
 
-.BlogSec h4{
+.BlogSec h4 {
   margin: 10px 0;
+  padding: 0 50px;
 }
 
-.BlogHeadSec{
-  display: display;
-  justify-content: space-betweenx;
+.BlogHeadSec {
+  display: flex;
+  justify-content: space-between;
 }
 
-.BlogHeadSec h2{
+.BlogHeadSec h2 {
   margin-bottom: 10px;
   font-size: 40px;
+  padding-left: 50px;
 }
 
-.BlogHeadSec button{
-  background-color: #CCF32F;
+.BlogBtn button{
+  background-color: #ccf32f;
   padding: 14px 38px;
   border-radius: 38px;
   border: none;
   font-size: 16px;
+  align-items: center;
+  margin-right: 40px;
+}
+
+.BlogImgSec{
+  display: flex;
+  justify-content: space-between;
+  padding: 0 50px;
+}
+
+.BlogImgSec img{
   
+}
+
+@media (max-width: 769px) {
+  
+  .navigation a{
+    margin: 0 50px 0 0;
+  }
+
+  .navigation button{
+    padding: 7px 15px;
+  }
+  
+  .HeroSection{
+    padding: 0;
+  }
+
+  .Steps {
+    margin: 0;
+  }
+  .step {
+    padding: 0px 20px;
+    margin: 10px 20px;
+  }
+
+  .container{
+    padding: 20px;
+  }
+
+  .card{
+    padding: 20px;
+  }
+
+  .card img{
+    width: 40px;
+  }
+
+  .LeftArr{
+    padding: 0 9px;
+  }
+
+  .RightArr{
+    padding: 0 9px;
+  }
+
+}
+
+@media (max-width: 426px){
+  
+.navigation a{
+  margin: 10px 6px 0 6px;
+}
+
+.navigation button{
+  padding: 3px 3px;
+}
+  
+  .Steps{
+    flex-wrap: wrap;
+  }
+
+  .CardContainer{
+    flex-wrap: wrap;
+  }
+
+  .component h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+  }
+
+  .Frames{
+    flex-wrap: wrap;
+  }
+
+}
+
+@media (max-width: 376px){
+  .navigation{
+    padding-top: 10px ;
+  }
+
+  .navigation a{
+    margin: 0px 2px;
+  }
+
+  .navigation button{
+    margin: 0;
+  }
+
+  .component h2 {
+    font-size: 32px;
+}
+
 }
