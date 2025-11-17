@@ -1,6 +1,7 @@
 * {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 @font-face{
@@ -15,6 +16,9 @@
 
 .header {
   background-image: url(assests/Rectangle2.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 }
 
 .headerBG {
@@ -84,6 +88,7 @@
   border-radius: 38px;
   border: none;
   font-size: 16px;
+  display: flex;
   align-items: center;
 }
 
@@ -112,6 +117,7 @@
   background-color: #d9ed82;
   padding: 50px;
   margin-bottom: 50px;
+  color: #0E3D4D;
 }
 
 .CardContainer {
@@ -130,6 +136,7 @@
 .HeaderSec {
   margin: 50px;
   font-size: 20px;
+  color: #0E3D4D;
 }
 
 .component {
@@ -144,17 +151,17 @@
 }
 
 .RightArr {
-  background-color: black;
+  background-color: #0E3D4D;
   border-radius: 25px;
   padding: 3px 15px;
-  border: 2px solid black;
+  border: 2px solid #0E3D4D;
 }
 
 .LeftArr {
   border-radius: 25px;
   padding: 3px 15px;
   background: transparent;
-  border: 2px solid black;
+  border: 2px solid #0E3D4D;
 }
 
 .Frames {
@@ -167,81 +174,62 @@
 
 .FrameBG1 {
   background-image: url(assests/Rectangle8.png);
-  width: 327px;
-  height: 452px;
-  opacity: 1;
+  width: 100%;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  height: 450px;
   border-radius: 20px;
+  background-repeat: no-repeat;
 }
 
 .FrameBG2 {
   background-image: url(assests/Rectangle8.1.png);
-  width: 327px;
-  height: 452px;
-  opacity: 1;
+  width: 100%;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  height: 450px;
   border-radius: 20px;
+  background-repeat: no-repeat;
 }
 
 .FrameBG3 {
   background-image: url(assests/Rectangle8.2.png);
-  width: 327px;
-  height: 452px;
-  opacity: 1;
+  width: 100%;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  height: 450px;
   border-radius: 20px;
+  background-repeat: no-repeat;
 }
 
 .FrameBG4 {
   background-image: url(assests/Rectangle8.3.png);
-  width: 327px;
-  height: 452px;
-  opacity: 1;
+  width: 100%;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  height: 450px;
   border-radius: 20px;
+  background-repeat: no-repeat;
 }
 
-
-
-
-.GImg1 {
-  background-image: url(assests/Rectangle11.png);
-  width: 390px;
-  height: 404px;
-  opacity: 1;
-  border-radius: 20px;
+.text{
+  padding-bottom: 30px;
 }
 
-.GImg2 {
-  background-image: url(assests/Rectangle11.1.png);
-  width: 816px;
-  height: 404px;
-  opacity: 1;
-  border-radius: 20px;
+.text h2{
+  padding: 10px 0px ;
 }
-
-.GImg3 {
-  background-image: url(assests/Rectangle11.2.png);
-  width: 390px;
-  height: 404px;
-  opacity: 1;
-  border-radius: 20px;
-}
-
-.GImg4 {
-  background-image: url(assests/Rectangle11.3.png);
-  width: 390px;
-  height: 404px;
-  opacity: 1;
-  border-radius: 20px;
-}
-
-.GImg5 {
-  background-image: url(assests/Rectangle11.4.png);
-  width: 390px;
-  height: 404px;
-  opacity: 1;
-  border-radius: 20px;
+.text p{
+  padding: 10px 0;
 }
 
 .BlogSec {
-  padding: 0 50px;
+  padding: 0 50px 50px 50px;
+  color: #0E3D4D;
 }
 
 .BlogSec h4 {
@@ -266,19 +254,280 @@
   border-radius: 38px;
   border: none;
   font-size: 16px;
+  display: flex;
   align-items: center;
   margin-right: 40px;
 }
 
 .BlogImgSec{
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 40% 60%;
+  /* justify-content: space-between; */
   padding: 0 50px;
+  align-items: center;
 }
 
-.BlogImgSec img{
-  
+.LeftImg {
+  width: 400px;
+  height: 400px;
 }
+
+.BlogCont{
+
+  padding-right: 50px;
+}
+
+.rent img{
+  padding-left: 15px;
+}
+
+.rent h2{
+  padding: 15px 0px 0px 15px;
+}
+
+.rent p{
+  padding: 7px 15px 7px 15px;
+}
+
+.rent h5{
+  display: flex;
+  align-items: center;
+  padding: 0px 0px 20px 15px;
+}
+
+.TripGallery{
+  padding: 50px;
+  color: #0E3D4D;
+}
+
+.TripGallery h5{
+  text-align: center;
+  padding: 5px;
+}
+
+.TripGallery h3{
+  text-align: center;
+  padding:20px;
+  font-size: 35px;
+}
+
+.Gallery{
+  margin: 0 50px;
+  text-align: center;
+
+}
+
+.GallerySec1{
+  display: grid;
+  grid-template-columns: 39% 59%;
+  height: 400px;
+  gap: 2%;
+}
+
+.Gallery h2{
+  font-size: 32px;
+  color: white;
+}
+
+.Gallery P{
+  color: white;
+}
+
+.GImg1 {
+  background-image: url(assests/Rectangle11.png);
+  width: 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  align-items: end;
+}
+
+.GImg2 {
+  background-image: url(assests/Rectangle11.1.png);
+  width: 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  align-items: end;
+}
+
+.galleryContent{
+
+}
+
+.GallerySec2{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+
+}
+
+.GImg3 {
+  background-image: url(assests/Rectangle11.2.png);
+  width: 100%;
+  height: 404px;
+  border-radius: 20px;
+  background-repeat: no-repeat;
+  margin: 0 10px 0 0;
+  display: flex;
+  align-items: end;
+  padding: 20px;
+}
+
+.GImg4 {
+  background-image: url(assests/Rectangle11.3.png);
+  width: 100%;
+  height: 404px;
+  border-radius: 20px;
+  background-repeat: no-repeat;
+  margin: 0 10px 0 0;
+  display: flex;
+  align-items: end;
+  padding: 20px;
+}
+
+.GImg5 {
+  background-image: url(assests/Rectangle11.4.png);
+  width: 100%;
+  height: 404px;
+  border-radius: 20px;
+  background-repeat: no-repeat;
+  margin: 0 10px 0 0;
+  display: flex;
+  align-items: end;
+  padding: 20px;
+}
+
+.btn4{
+  background-color: #ccf32f;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 38px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  margin: 40px auto;
+  ;
+}
+
+.TestimonialSec{
+  text-align: center;
+  color: #0E3D4D;
+}
+
+.TestimonialsHead h3{
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.TestimonialsHead h2{
+  margin-bottom: 30px;
+  font-size: 48px;
+}
+
+.TestimonialsHead p{
+  font-size: 20px;
+  width: 650px;
+  margin: auto;
+
+}
+
+.StarImages img{
+  margin: 50px 0;
+  padding: 0 5px;
+}
+
+.TestimonialsProf img{
+  padding: 20px;
+}
+
+.ReadyToGo{
+  padding: 50px;
+  text-align: center;
+  background-color: #112F38;
+  color: white;
+  font-size: 38px;
+}
+
+.btn5{
+  background-color: #ccf32f;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  display: flex;
+  font-size: 16px;
+  margin: 20px auto;
+  align-items: center;
+}
+
+.btn5 img{
+  padding-left: 8px;
+}
+
+.FooterNavbar {
+  padding: 30px 50px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-family: "Inter";
+  align-items: center ;
+}
+
+.Navigation{
+  margin: 0 20 0 50px;
+}
+
+.Navigation a {
+  color: #112F38;
+  font-size: 15px;
+  text-decoration: none;
+  margin: 0 30px;
+}
+
+
+
+.btn6 {
+  padding: 14px 38px;
+  border-radius: 38px;
+  border-color: #112F38;
+  border: 2px solid #112F38;
+  font-size: 16px;
+  background: transparent;
+  color: #112F38;
+}
+
+.hr{
+  margin: 50px;
+}
+
+.footer{
+  margin: 50px;
+  display: flex;  
+  justify-content: space-between;
+}
+
+.RightImg img{
+  padding: 8px;
+} 
+
+@media (max-width: 1025px){
+  .LeftImg {
+    width: 100%;
+    height: 310px;
+  }
+
+  .BlogCont{
+    width: 100%;
+  }
+
+}
+
 
 @media (max-width: 769px) {
   
@@ -322,6 +571,39 @@
     padding: 0 9px;
   }
 
+  .Frames{
+    flex-wrap:wrap ;
+  }
+  .FrameBG1{
+    justify-content: flex-start;
+  }
+
+  .FrameBG2{
+    justify-content: flex-start;
+  }
+
+  .FrameBG3{
+    justify-content: flex-start;
+  }
+
+  .FrameBG4{
+    justify-content: flex-start;
+  }
+
+  .BlogHeadSec h2 {
+    font-size: 29px;
+  }
+  .TripGallery{
+    padding: 0 10px 0 0;
+  }
+  .Gallery{
+  margin: 0 50px;
+  }
+
+  .Gallery h2{
+    font-size: 23px;
+  }
+
 }
 
 @media (max-width: 426px){
@@ -351,6 +633,73 @@
     flex-wrap: wrap;
   }
 
+  .BlogImgSec{
+   grid-template-columns: 100%;
+  }
+
+  .LeftImg {
+   margin-bottom: 25px;
+  }
+
+  .GallerySec1{
+    height: 765px;
+    grid-template-columns: 1fr;
+  }
+
+
+  .GallerySec2{
+    flex-wrap: wrap;
+  }
+
+  .GImg3{
+    margin: 0 0 40px 0;
+  }
+
+  .GImg4{
+     margin: 0 0 40px 0;
+  }
+
+  .GImg5{
+     margin: 0 0 40px 0;
+  }
+
+  .TestimonialsHead h3{
+    font-size: 16px;
+  }
+
+  .TestimonialsHead h2{
+    font-size: 32px;
+  }
+
+  .TestimonialsHead p{
+    font-size: 15px;
+    width: 340px;
+  }
+
+  .StarImages img{
+    width: 25px;
+  }
+
+  .TestimonialsProf{
+    display: flex;
+    overflow-x: scroll;
+    align-items: center;
+  }
+
+  .ReadyToGo{
+    font-size: 20px;
+  }
+
+
+  .btn5{
+    padding: 5px 10px;
+
+  }
+
+  .btn5 img{
+    padding: 3px;
+  }
+
 }
 
 @media (max-width: 376px){
@@ -369,5 +718,7 @@
   .component h2 {
     font-size: 32px;
 }
+
+  
 
 }
